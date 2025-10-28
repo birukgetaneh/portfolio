@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biruk Getaneh - Portfolio</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<!-- Font Awesome Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+<!-- CSS -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Fixed Vertical Social Bar -->
+<div class="social-bar">
+  <a href="https://github.com/YourGitHubUsername" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+  <a href="https://www.linkedin.com/in/YourLinkedInProfile" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+  <a href="tel:+251927906988" title="Call Me"><i class="fas fa-phone"></i></a>
+</div>
+
+<header>
+  <h2>Biruk Getaneh</h2>
+  <nav class="main-nav">
+    <a href="#home" class="active">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+    <a href="https://github.com/YourGitHubUsername" target="_blank" class="social"><i class="fab fa-github"></i></a>
+    <a href="https://www.linkedin.com/in/YourLinkedInProfile" target="_blank" class="social"><i class="fab fa-linkedin"></i></a>
+    <a href="tel:+251927906988" class="social"><i class="fas fa-phone"></i></a>
+  </nav>
+  <div id="hamburger"><div></div><div></div><div></div></div>
+  <button id="modeToggle">Dark Mode</button>
+  <nav class="mobile-nav" id="mobileNav">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+    <a href="https://github.com/YourGitHubUsername" target="_blank" class="social"><i class="fab fa-github"></i> GitHub</a>
+    <a href="https://www.linkedin.com/in/YourLinkedInProfile" target="_blank" class="social"><i class="fab fa-linkedin"></i> LinkedIn</a>
+    <a href="tel:+251927906988" class="social"><i class="fas fa-phone"></i> Call Me</a>
+  </nav>
+</header>
+
+<section id="home">
+  <img src="profile.jpg" alt="Profile Image" class="profile-img">
+  <h1>Hi, I'm Biruk</h1>
+  <h2 id="typing"></h2>
+  <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Contact Me</button>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I am Biruk Getaneh, a third-year Computer Science student at the University of Gondar. I am passionate about exploring different technologies and continuously learning new programming skills. So far, I have completed various courses and currently taking six courses this semester. This portfolio showcases my projects and demonstrates my growth as a programmer.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>My Skills</h2>
+  <div class="skill">
+    <div class="skill-name">HTML & CSS <span class="skill-percentage">95%</span></div>
+    <div class="skill-bar"><div class="skill-progress" data-progress="95%"></div></div>
+  </div>
+  <div class="skill">
+    <div class="skill-name">JavaScript <span class="skill-percentage">85%</span></div>
+    <div class="skill-bar"><div class="skill-progress" data-progress="85%"></div></div>
+  </div>
+  <div class="skill">
+    <div class="skill-name">Python <span class="skill-percentage">70%</span></div>
+    <div class="skill-bar"><div class="skill-progress" data-progress="70%"></div></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>My Projects</h2>
+  <div class="projects-grid">
+    <div class="project" data-project="web">
+      <img src="https://source.unsplash.com/300x200/?car" alt="Car Rental System">
+      <h3>Car Rental System</h3>
+    </div>
+    <div class="project" data-project="app">
+      <img src="https://source.unsplash.com/300x200/?book" alt="Simple Book Wishlist">
+      <h3>Simple Book Wishlist</h3>
+    </div>
+    <div class="project" data-project="python">
+      <img src="https://source.unsplash.com/300x200/?library" alt="Library Management System">
+      <h3>Library Management System</h3>
+    </div>
+    <div class="project" data-project="shop">
+      <img src="https://source.unsplash.com/300x200/?shopping" alt="Online Shopping">
+      <h3>Online Shopping</h3>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <form id="contactForm">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message" rows="5" required></textarea>
+    <button type="submit" class="submit-btn">Send Message</button>
+  </form>
+  <p>Or call me directly: <a href="tel:+251927906988">+251 927 906 988</a></p>
+</section>
+
+<footer>
+  &copy; 2025 Biruk Getaneh. &nbsp;
+  <a href="https://github.com/YourGitHubUsername" target="_blank" class="social"><i class="fab fa-github"></i></a>
+  <a href="https://www.linkedin.com/in/YourLinkedInProfile" target="_blank" class="social"><i class="fab fa-linkedin"></i></a>
+  <a href="tel:+251927906988" class="social"><i class="fas fa-phone"></i></a>
+</footer>
+
+<!-- Back to Top Button -->
+<button id="backToTop" title="Back to Top"><i class="fas fa-arrow-up"></i></button>
+
+<!-- EmailJS SDK -->
+<script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+<!-- JS -->
+<script src="script.js"></script>
+</body>
+</html>
